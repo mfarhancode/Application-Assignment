@@ -1,0 +1,308 @@
+/* For font of all elements */
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* To make container as grid and properties of container */
+.container {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "menu menu"
+        "sidebar content"
+        "footer footer";
+    grid-template-columns: 300px 1fr;
+    gap: 10px;
+    padding: 10px;
+    padding-right: 10px;
+    background-color: #4A4444;
+    border-radius: 15px;
+}
+
+/* For header section */
+.header {
+    grid-area: header;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    background: linear-gradient(135deg, #007A74, #1C1C1C);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* For heading in header */
+.header h1{
+    color: white;
+}
+
+/* For menu section */
+.menu {
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    grid-area: menu;
+    background-color: #2be390c9;
+    padding: 10px;
+}
+
+/* For sidebar section */
+.sidebar {
+    grid-area: sidebar;
+    background-color: #bdf1e0;
+    padding: 10px;
+    border-radius: 5px;
+    border-top: 10px inset #97ebc5c9;
+    height: 600px;
+}
+
+/* For content section */
+.content {
+    grid-area: content;
+    background-color: #7df0ca  ;
+    padding: 15px;
+}
+
+/* For text sections and images in home page */
+
+.text_sections {
+  display: flex;
+}
+
+.text_sections > div {
+  width: 50%;
+}
+
+img {
+    background-color: gray;
+    /* width: 200px; */
+    height: 150px;
+    /* object-fit: contain;       */
+    border-radius: 10px;
+    border: 5px solid #2be390c9;
+    border-left: none;
+    margin-left: 50px;
+}
+
+
+/* For footer section */
+.footer {
+    grid-area: footer;
+    background: linear-gradient(135deg, #007A74, #1C1C1C);
+    padding: 10px;
+    text-align: center;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+/* For p tag in footer section */
+.footer p{
+    color: #ffffff;
+}
+
+/* For all links in menu senction */
+.menu .btn1 , .btn2, .btn3, .btn4 {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #007A74;
+    color: white;
+    text-decoration: none; 
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+/* For hover effect on links in menu section */
+.menu .btn1:hover, .btn2:hover , .btn3:hover, .btn4:hover{
+    background-color: #005f5f;
+}
+
+/* For h2 tag on all pages */
+h2{
+    text-align: center;
+}
+
+/* For form on query page */
+
+.form_div{
+     display: flex;
+    justify-content: center;
+    /* background-color: ; */
+}
+form{
+    background-color: #2be390c9;
+    padding: 40px;
+    border-radius: 15px;
+}
+.error {
+    color: red;
+    font-size: 0.9em;
+  }
+  
+#form_submittion {
+    color: green;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#submit_button{
+    background-color: #007A74;
+    color: white;
+    width: 40%;
+    height: 30px;
+    font-weight: bold;
+    font-size: large;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+#submit_button:hover{
+    background-color: #005f5f;
+    font-size: larger;
+}
+.button_div{
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* For validation page */
+#content_evaluation {
+    text-align: center;
+  }
+
+.evaluation_table{
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #2be390c9;
+    margin: auto;
+    text-align: left;
+}
+
+.evaluation_table th, .evaluation_table td{
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.evaluation_table input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+}
+
+th, .confirmasi{
+    text-align: center;
+}
+th, .confirmasi{
+    text-align: center;
+}
+
+
+/* for about us page */
+.abs {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.allcard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cardwrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #2be390c9;
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.tabeltugas table {
+  background-color: #2be390c9;
+  margin-top: 30px;
+  border: 1px solid black;
+  border-radius: 10px;
+  width: 100%;
+}
+
+.tabeltugas th, .tabeltugas td {
+  border: 1px solid black;
+  padding: 5px;
+  text-align: center;
+}
+
+.referensilink {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.referensilink table {
+    background-color: #2be390c9;
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: 80%;
+    border: 1px solid black;
+}
+
+.referensilink th, .referensilink td {
+    border: 1px solid black; 
+    padding: 8px;
+    text-align: center;
+}
+
+.referensilink a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.tbl, .tbl th, .tbl td {
+    border-collapse: collapse; 
+    width: auto;
+    border: 1px solid black;
+    padding: 10px;
+}
+
+input {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding-left: 10px;
+}
+
+select {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    resize: none;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 250px;
+    height: 100px;
+}
+
+option {
+    text-align: center;
+}
+
+.cls {
+    display: flex;
+    gap: 10px;
+}
+
+.hcls {
+    border-right: 3px solid black;
+    padding-right: 10px;
+}
